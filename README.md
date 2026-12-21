@@ -6,6 +6,8 @@
   </picture>
 </p>
 
+<p align="center"><em>CS undergrad at SEECS, NUST Islamabad · Building ML/graph systems, 3D civic interfaces &amp; visual analytics.</em></p>
+
 > **Reference Archive Notice** — This profile is actively being curated and does not yet host full codebases for the projects below. Selected visuals, live application captures, and narrated walkthrough videos are shared here as a reference archive while repositories are cleaned and prepared for public release.
 
 ---
