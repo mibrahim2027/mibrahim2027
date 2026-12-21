@@ -6,6 +6,14 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wip-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wip-light.svg" />
+    <img alt="Work in progress: some codebases are private or under maintenance and are being released step by step" src="./assets/wip-dark.svg" width="100%" />
+  </picture>
+</p>
+
 ### About
 
 Computer Science undergraduate (**BSCS (2024–2028)**) at **SEECS, National University of Sciences & Technology (NUST)**, Islamabad. I build graph-based ML and recommendation systems, probabilistic/sequential decision models (Bayesian networks, HMMs, MDPs), 3D civic operations interfaces, and data visualization dashboards.
@@ -124,11 +132,3 @@ Computer Science undergraduate (**BSCS (2024–2028)**) at **SEECS, National Uni
 ---
 
 <sub>Note: Several private or in-progress codebases and restricted datasets are being cleaned for incremental public release.</sub>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/maintenance-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/maintenance-light.svg" />
-    <img alt="Release pipeline: private codebases are sanitized and tested before public release" src="./assets/maintenance-dark.svg" width="100%" />
-  </picture>
-</p>

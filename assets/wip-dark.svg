@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="Work in progress: some codebases are private or under maintenance and are being released step by step">
+<defs>
+<clipPath id="card"><rect x="1" y="1" width="958" height="238" rx="12"/></clipPath>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1f2937" stroke-width="0.6" stroke-opacity="0.5"/></pattern>
+<pattern id="hz" width="32" height="18" patternUnits="userSpaceOnUse" patternTransform="skewX(-45)"><rect width="32" height="18" fill="#f59e0b"/><rect width="16" height="18" fill="#15171a"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b0f14"/><stop offset="100%" stop-color="#131a23"/></linearGradient>
+<style>
+.eb{font:700 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:2px;fill:#f59e0b}
+.t{font:800 42px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:-0.8px;fill:#f2f5f8}
+.s{font:400 14.5px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#aab4bf}
+.c{font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.6px}
+.move{animation:mv 1.6s linear infinite}
+.blink{animation:bl 1.4s steps(1) infinite}
+@keyframes mv{to{transform:translateX(32px)}}
+@keyframes bl{0%,100%{opacity:1}50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){.move,.blink{animation:none}}
+</style>
+</defs>
+<rect x="0.75" y="0.75" width="958.5" height="238.5" rx="12" fill="url(#bg)" stroke="#2a2f36" stroke-width="1.5"/>
+<rect x="1" y="1" width="958" height="238" rx="12" fill="url(#grid)"/>
+<g clip-path="url(#card)">
+<g class="move" style="transform:translateX(-32px)"><rect x="0" y="0" width="1000" height="18" fill="url(#hz)"/><rect x="0" y="222" width="1000" height="18" fill="url(#hz)"/></g>
+</g>
+<!-- road-works sign -->
+<g transform="translate(40,38)">
+<polygon points="84,10 158,150 10,150" fill="#f59e0b" stroke="#0b0f14" stroke-width="8" stroke-linejoin="round"/>
+<g fill="none" stroke="#0b0f14" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70,74 L80,100 L72,124"/><path d="M80,100 L92,124"/><path d="M72,86 L96,98 L108,116"/>
+<path d="M96,98 L112,86"/>
+</g>
+<circle cx="66" cy="66" r="7.5" fill="#0b0f14"/>
+<path d="M102,128 L120,106 L138,128 Z" fill="#0b0f14"/>
+<circle cx="84" cy="-8" r="7" fill="#ef4444" class="blink"/>
+</g>
+<text x="250" y="66" class="eb">ROAD WORKS AHEAD · MAINTENANCE IN PROGRESS</text>
+<text x="250" y="114" class="t">Work in progress</text>
+<text x="250" y="142" class="s">Some codebases are private or still being cleaned. Public releases roll out step by step.</text>
+<rect x="250" y="166" width="156" height="34" rx="8" fill="#121821" stroke="#10b981" stroke-width="1.2"/>
+<text x="264" y="188" class="c" style="fill:#10b981"><tspan>✓</tspan>  01 · PRIVATE</text>
+<rect x="425" y="166" width="156" height="34" rx="8" fill="#121821" stroke="#10b981" stroke-width="1.2"/>
+<text x="439" y="188" class="c" style="fill:#10b981"><tspan>✓</tspan>  02 · SANITIZE</text>
+<rect x="600" y="166" width="156" height="34" rx="8" fill="#121821" stroke="#f59e0b" stroke-width="1.8"/>
+<text x="614" y="188" class="c" style="fill:#f59e0b"><tspan class="blink">●</tspan>  03 · TEST</text>
+<rect x="775" y="166" width="156" height="34" rx="8" fill="#121821" stroke="#2b3644" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="789" y="188" class="c" style="fill:#8b95a1"><tspan>○</tspan>  04 · PUBLIC</text>
+</svg>
